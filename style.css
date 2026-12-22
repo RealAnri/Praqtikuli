@@ -1,0 +1,191 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Noto Sans Georgian', Arial, sans-serif;
+  background-color: #edf3f5;
+  color: #1c2d33;
+  line-height: 1.7;
+}
+
+/* ზედა ნავიგაცია */
+.top-bar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #d7e4e8;
+  padding: 16px 24px;
+}
+
+.nav-wrap {
+  max-width: 920px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  text-decoration: none;
+  color: #164e63;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #3f5760;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #164e63;
+}
+
+/* მთავარი კონტეინერი და სექცია */
+.page {
+  max-width: 920px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.featured-section {
+  background-color: #ffffff;
+  border: 1px solid #d7e4e8;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(22, 78, 99, 0.10);
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+}
+
+/* ტექსტური ბლოკი (div) */
+.content-box {
+  padding: 36px 40px 42px;
+}
+
+.category-tag {
+  display: inline-block;
+  background-color: #fff1e8;
+  color: #c25e36;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.content-box h1 {
+  color: #0f3a4a;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.intro-text {
+  color: #465b63;
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.nature-quote {
+  background-color: #f4f9fa;
+  border-left: 4px solid #164e63;
+  color: #214552;
+  font-size: 15px;
+  font-style: italic;
+  padding: 16px 20px;
+  border-radius: 0 10px 10px 0;
+  margin-bottom: 30px;
+}
+
+/* 3 ბარათი ფაქტებისთვის */
+.facts-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.fact-box {
+  flex: 1;
+  background-color: #f7fafb;
+  border: 1px solid #dce8ec;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.fact-box h3 {
+  color: #164e63;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.fact-box p {
+  color: #52676f;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* ღილაკი */
+.action-btn {
+  display: inline-block;
+  background-color: #164e63;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 26px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.action-btn:hover {
+  background-color: #0f3a4a;
+  transform: translateY(-2px);
+}
+
+/* ქვედა ნაწილი */
+.site-footer {
+  text-align: center;
+  color: #60757d;
+  font-size: 14px;
+  padding: 12px 20px 36px;
+}
+
+/* მობილურზე ადაპტაცია */
+@media (max-width: 720px) {
+  .hero-image {
+    height: 260px;
+  }
+
+  .content-box {
+    padding: 24px 20px 28px;
+  }
+
+  .content-box h1 {
+    font-size: 25px;
+  }
+
+  .facts-row {
+    flex-direction: column;
+  }
+}
